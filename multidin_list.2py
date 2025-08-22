@@ -1,0 +1,32 @@
+mainLis = []
+Innerlist1 = []
+Innerlist2 = []
+Innerlist3 = []
+
+for i in range(0,9):
+    if i < 3 :
+        x = int(input("Enter a number a append in a list :" ))
+        Innerlist1.append(x)
+            
+    if i >= 3 and i < 6 :
+        x = int(input("Enter a number to append in a list:" ))
+        Innerlist2.append(x)
+        
+    if i >=6 :
+        x = int(input("Enter a number to append in a list:" ))
+        Innerlist3.append(x)
+        
+mainLis.append(Innerlist1)
+mainLis.append(Innerlist2)
+mainLis.append(Innerlist3)
+
+print("Original List ",mainLis)
+for i in mainLis:
+    for j in range (0,len(i)):
+        print("Current value :" ,i[j])
+        print("Updated value :" ,i[j]*2)
+        print("-------------")
+        print()
+        i[j] = i[j]*2
+        
+print("Updated list ",mainLis)

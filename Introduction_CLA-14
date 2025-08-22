@@ -1,0 +1,10 @@
+from sys import *
+
+print("--- Demonstration user Input with command line Argumanet")
+print()
+
+print("Total Number of Argumant : ", len(argv))
+print("Name of the Application : " ,argv[0])
+print("First Argument : ",argv[1])
+
+
